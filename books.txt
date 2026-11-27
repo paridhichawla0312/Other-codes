@@ -1,0 +1,20 @@
+| 391 | Pride and Prejudice     | Jane Austen     | Romance / Classic Fiction     | 1 |
+| 879 | To Kill a Mockingbird     | Harper Lee     | Southern Gothic / Classic Fiction     | 9 |
+| 678 | The Great Gatsby     | F. Scott Fitzgerald     | Modernist / Classic Fiction     | 7 |
+| 561 | War and Peace     | Leo Tolstoy     | Historical Fiction     | 9 |
+| 575 | Crime and Punishment     | Fyodor Dostoevsky     | Psychological Fiction     | 4 |
+| 998 | A Tale of Two Cities     | Charles Dickens     | Historical Fiction     | 7 |
+| 537 | Harry Potter and the Philosopher’s Stone     | J.K. Rowling     | Fantasy     | 5 |
+| 964 | The Lord of the Rings     | J.R.R. Tolkien     | High Fantasy     | 3 |
+| 852 | The Little Prince     | Antoine de Saint-Exupéry     | Fantasy / Fable     | 5 |
+| 495 | The Alchemist     | Paulo Coelho     | Fantasy / Allegory     | 8 |
+| 514 | Nineteen Eighty-Four     | George Orwell     | Dystopian Science Fiction     | 8 |
+| 248 | Dune     | Frank Herbert     | Science Fiction     | 4 |
+| 185 | Murder on the Orient Express     | Agatha Christie     | Mystery / Detective Fiction     | 9 |
+| 801 | The Adventures of Sherlock Holmes     | Arthur Conan Doyle     | Mystery / Detective Fiction     | 5 |
+| 760 | In Cold Blood     | Truman Capote     | True Crime / Non-Fiction Novel     | 8 |
+| 222 | The Diary of a Young Girl     | Anne Frank     | Autobiography / Memoir     | 1 |
+| 876 | My Experiments with Truth     | Mahatma Gandhi     | Autobiography     | 9 |
+| 704 | The Discovery of India     | Jawaharlal Nehru     | History / Non-Fiction     | 3 |
+| 823 | On the Origin of Species     | Charles Darwin     | Science / Non-Fiction     | 1 |
+| 313 | test | abc | abcd | 4 |
